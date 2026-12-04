@@ -1,0 +1,29 @@
+{
+    "rapor_tarihi": "2026-12-04",
+    "toplam_uye": 5,
+    "toplam_kitap": 7,
+    "toplam_odunc": 6,
+    "geciken_kitap_sayisi": 2,
+    "gecikenler": [
+        {
+            "odunc_id": "O001",
+            "uye_id": "U01",
+            "uye": "Ayşe Yılmaz",
+            "kitap_id": "K01",
+            "kitap": "Kürk Mantolu Madonna",
+            "alis_tarihi": "2026-11-01",
+            "gecikme_gunu": 19,
+            "ceza_tl": "47.50"
+        },
+        {
+            "odunc_id": "O005",
+            "uye_id": "U01",
+            "uye": "Ayşe Yılmaz",
+            "kitap_id": "K06",
+            "kitap": "Python ile Programlama",
+            "alis_tarihi": "2026-11-15",
+            "gecikme_gunu": 5,
+            "ceza_tl": "12.50"
+        }
+    ]
+}
